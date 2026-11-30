@@ -1,0 +1,7 @@
+seg/
+*.png
+vo16.wav
+video.mp4
+audio.m4a
+s[0-9][0-9].mp4
+mix.wav
